@@ -1,0 +1,263 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.6/schema.json
+cv:
+  name: Alex Bracken
+  headline:
+  location: Toledo, OH
+  email: alex@alexbracken.co
+  photo:
+  phone: +1-260-710-2791
+  website: https://alexbracken.co
+  social_networks:
+    - network: LinkedIn
+      username: alexbracken
+  custom_connections:
+  sections:
+    summary:
+      - Versatile reporter who distills complex information into clear, concise stories that meet the moment. Drawing on a wide range of reporting experiences, I write thorough stories and contribute photos and graphics that engage readers. I thrive on deadlines and bounce easily between daily assignments and long-term projects.
+    education:
+      - institution: Ball State University
+        area: Journalism Graphics
+        degree: BA
+        start_date: 2020-08
+        end_date: 2023-05
+        location: Muncie, Ind.
+        highlights:
+          - Concentration in media development and design, minor in emerging media
+          - Graduated *summa cum laude* with a 3.96 GPA
+    experience:
+      - company: The Blade
+        position: General Assignment Reporter
+        start_date: 2025-01
+        end_date: present
+        location: Toledo, Ohio
+        summary: Covering courts, local government, breaking news, education, and features as assigned
+        highlights:
+          - Write 4-5 in-depth stories weekly on tight deadlines, balancing long-term projects with daily assignments and county government beat coverage
+          - Contribute photos, video, and data graphics to accompany stories in print and online
+          - Investigate leads and navigate complex stories involving public agencies, utilizing public records requests to produce original reporting that holds officials accountable 
+      - company: Marion Chronicle-Tribune
+        position: Interim Managing Editor
+        start_date: 2024-09
+        end_date: 2024-12
+        location: Marion, Ind.
+        summary: Managed a newspaper during an extended transition between editors
+        highlights:
+          - Produced stories as the newspaper's only reporter, publishing daily issues and forming connections to freelancers and student journalists to supplement coverage
+          - Hired and trained new reporting staff and helped incoming editor transition into the role
+      - company: Indiana Plain Dealer
+        position: Local Managing Editor
+        start_date: 2023-07
+        end_date: 2024-12
+        location: Peru, Ind.
+        summary: Ran a weekly newspaper as its sole reporter, fostering connections with the community
+        highlights:
+          - Wrote 8-10 stories weekly spanning crime, local government, courts, and features
+          - Generated story ideas, wrote articles, and took photographs to produce high-quality local coverage online and in print
+          - Implemented a social media strategy and enhanced search engine optimization (SEO) to grow digital audience engagement by 120%
+      - company: Ball State Daily News
+        position: Art Director
+        start_date: 2022-08
+        end_date: 2023-05
+        location: Muncie, Ind.
+        summary:
+        highlights:
+          - Coached a team of student designers creating data graphics, illustrations, and layouts for an award-winning weekly news magazine with a circulation of 7,000
+          - Coordinated between student photographers, journalists, and designers throughout the reporting process to create impactful visuals on deadline
+      - company: CCIM Outreach
+        position: Social Media Coordinator
+        start_date: 2022-08
+        end_date: 2023-05
+        location: Muncie, Ind.
+        summary:
+        highlights:
+          - Planned and executed social media and email campaigns, collaborating with college leadership to drive registration for a 1,000-student journalism workshop
+          - Created written marketing content with an emphasis on storytelling
+    skills:
+      - label: Areas of interest
+        details: Higher education, county government, justice reform, foster care, economic development, data centers
+      - label: Skills
+        details: Journalistic writing, data visualization, photojournalism, copy editing, news graphics, public records
+      - label: Technologies
+        details: HTML, CSS, Python, PHP, Wordpress, Adobe Photoshop, Illustrator, Lightroom, and InDesign; Flourish, Datawrapper, DocumentCloud
+
+design:
+  theme: classic
+  page:
+    size: us-letter
+    top_margin: 0.7in
+    bottom_margin: 0.7in
+    left_margin: 0.7in
+    right_margin: 0.7in
+    show_footer: false
+    show_top_note: true
+  colors:
+    name: rgb(0, 0,0)
+    body: rgb(0, 0, 0)
+    headline: rgb(0, 0, 0)
+    connections: rgb(0, 0, 0)
+    section_titles: rgb(0, 0, 0)
+    links: rgb(0, 0, 0)
+    footer: rgb(128, 128, 128)
+    top_note: rgb(128, 128, 128)
+  typography:
+    line_spacing: 0.5em
+    alignment: justified-with-no-hyphenation
+    date_and_location_column_alignment: right
+    font_family:
+      body: Source Sans 3
+      name: Source Sans 3
+      headline: Source Sans 3
+      connections: Source Sans 3
+      section_titles: Source Sans 3
+    font_size:
+      body: 10pt
+      name: 30pt
+      headline: 10pt
+      connections: 10pt
+      section_titles: 1.4em
+    small_caps:
+      name: false
+      headline: false
+      connections: false
+      section_titles: false
+    bold:
+      name: true
+      headline: false
+      connections: false
+      section_titles: true
+  links:
+    underline: true
+    show_external_link_icon: false
+  header:
+    alignment: center
+    photo_width: 3.5cm
+    photo_position: left
+    photo_space_left: 0.4cm
+    photo_space_right: 0.4cm
+    space_below_name: 0.7cm
+    space_below_headline: 0.7cm
+    space_below_connections: 0.7cm
+    connections:
+      phone_number_format: national
+      hyperlink: true
+      show_icons: true
+      display_urls_instead_of_usernames: false
+      separator: ''
+      space_between_connections: 0.5cm
+  section_titles:
+    type: with_partial_line
+    line_thickness: 0.5pt
+    space_above: 0.5cm
+    space_below: 0.3cm
+  sections:
+    allow_page_break: true
+    space_between_regular_entries: 0.75em
+    space_between_text_based_entries: 0.2em
+    show_time_spans_in:
+      - experience
+  entries:
+    date_and_location_width: 4.15cm
+    side_space: 0.2cm
+    space_between_columns: 0.1cm
+    allow_page_break: false
+    short_second_row: true
+    summary:
+      space_above: 0em
+      space_left: 0cm
+    highlights:
+      bullet: •
+      nested_bullet: •
+      space_left: 0.15cm
+      space_above: 0.4em
+      space_between_items: 0.2em
+      space_between_bullet_and_text: 0.5em
+  templates:
+    footer: ''
+    top_note: '*LAST_UPDATED CURRENT_DATE*'
+    single_date: MONTH_ABBREVIATION YEAR
+    date_range: START_DATE – END_DATE
+    time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+    one_line_entry:
+      main_column: '**LABEL:** DETAILS'
+    education_entry:
+      main_column: |-
+        **INSTITUTION**, AREA
+        SUMMARY
+        HIGHLIGHTS
+      degree_column: '**DEGREE**'
+      date_and_location_column: |-
+        LOCATION
+        DATE
+    normal_entry:
+      main_column: |-
+        **NAME**
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: |-
+        LOCATION
+        DATE
+    experience_entry:
+      main_column: |-
+        **COMPANY**, POSITION
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: |-
+        LOCATION
+        DATE
+    publication_entry:
+      main_column: |-
+        **TITLE**
+        SUMMARY
+        AUTHORS
+        URL (JOURNAL)
+      date_and_location_column: DATE
+locale:
+  language: english
+  last_updated: Last updated in
+  month: month
+  months: months
+  year: year
+  years: years
+  present: present
+  month_abbreviations:
+    - Jan.
+    - Feb.
+    - Mar.
+    - Apr.
+    - May
+    - June
+    - July
+    - Aug.
+    - Sept.
+    - Oct.
+    - Nov.
+    - Dec.
+  month_names:
+   - January
+   - February
+   - March
+   - April
+   - May
+   - June
+   - July
+   - August
+   - September
+   - October
+   - November
+   - December
+settings:
+  current_date: '2026-02-13'
+  render_command:
+    design:
+    locale:
+    typst_path: output/NAME_IN_SNAKE_CASE_RESUME.typ
+    pdf_path: output/NAME_IN_SNAKE_CASE_RESUME.pdf
+    markdown_path: output/NAME_IN_SNAKE_CASE_RESUME.md
+    html_path: output/NAME_IN_SNAKE_CASE_RESUME.html
+    png_path: output/NAME_IN_SNAKE_CASE_RESUME.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: true
+  bold_keywords: []
