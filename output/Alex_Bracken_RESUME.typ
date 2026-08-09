@@ -1,12 +1,14 @@
 // Import the rendercv function and all the refactored components
-#import "@preview/rendercv:0.1.0": *
+#import "@preview/rendercv:0.3.0": *
 
 // Apply the rendercv template with custom configuration
 #show: rendercv.with(
   name: "Alex Bracken",
+  title: "Alex Bracken - CV",
   footer: context { [] },
-  top-note: [ #emph[Last updated in Feb. 2026] ],
+  top-note: [ #emph[Last updated in Aug. 2026] ],
   locale-catalog-language: "en",
+  text-direction: ltr,
   page-size: "us-letter",
   page-top-margin: 0.7in,
   page-bottom-margin: 0.7in,
@@ -67,18 +69,19 @@
   entries-space-between-columns: 0.1cm,
   entries-allow-page-break: false,
   entries-short-second-row: true,
+  entries-degree-width: 1cm,
   entries-summary-space-left: 0cm,
   entries-summary-space-above: 0em,
   entries-highlights-bullet:  "•" ,
   entries-highlights-nested-bullet:  "•" ,
   entries-highlights-space-left: 0.15cm,
-  entries-highlights-space-above: 0.4em,
+  entries-highlights-space-above: 0.2em,
   entries-highlights-space-between-items: 0.2em,
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 2,
-    day: 13,
+    month: 8,
+    day: 9,
   ),
 )
 
@@ -86,7 +89,7 @@
 = Alex Bracken
 
 #connections(
-  [#connection-with-icon("location-dot")[Toledo, OH]],
+  [#connection-with-icon("location-dot")[Toledo, Ohio]],
   [#link("mailto:alex@alexbracken.co", icon: false, if-underline: false, if-color: false)[#connection-with-icon("envelope")[alex\@alexbracken.co]]],
   [#link("tel:+1-260-710-2791", icon: false, if-underline: false, if-color: false)[#connection-with-icon("phone")[(260) 710-2791]]],
   [#link("https://alexbracken.co/", icon: false, if-underline: false, if-color: false)[#connection-with-icon("link")[alexbracken.co]]],
@@ -96,7 +99,7 @@
 
 == Summary
 
-Versatile reporter who distills complex information into clear, concise stories that meet the moment. Drawing on a wide range of reporting experiences, I write thorough stories and contribute photos and graphics that engage readers. I thrive on deadlines and bounce easily between daily assignments and long-term projects.
+General assignment reporter with experience covering government, courts, and education at a daily newspaper, and independently running a weekly newspaper as its sole reporter. Past experience in photojournalism, data visualization, and graphic design helps add multimedia elements to reported stories that bring clarity to complex topics. Skilled in sorting through large volumes of public records to surface impactful and hard-to-get stories that hold public officials accountable.
 
 == Education
 
@@ -124,15 +127,17 @@ Versatile reporter who distills complex information into clear, concise stories 
 
 #regular-entry(
   [
-    #strong[The Blade], General Assignment Reporter
+    #strong[The Toledo Blade], General Assignment Reporter
 
-    #summary[Covering courts, local government, breaking news, education, and features as assigned]
+    #summary[Covering local government, courts, breaking news, education, and features at a metro daily]
 
-    - Write 4-5 in-depth stories weekly on tight deadlines, balancing long-term projects with daily assignments and county government beat coverage
+    - Write five in-depth stories weekly on tight deadlines, independently pursuing enterprise projects while completing daily assignments and county government beat coverage
 
-    - Contribute photos, video, and data graphics to accompany stories in print and online
+    - Investigate complex stories involving government agencies, using public records requests to produce impactful accountability journalism that advocates for the public interest
 
-    - Investigate leads and navigate complex stories involving public agencies, utilizing public records requests to produce original reporting that holds officials accountable
+    - Shoot photos, gather and analyze data to create visualizations, and take videos to create multimedia packages that provide context and clarity to readers
+
+    - Respond to breaking news events, quickly gathering information and coordinating with editors to publish accurate stories under competitive deadlines
 
   ],
   [
@@ -140,49 +145,32 @@ Versatile reporter who distills complex information into clear, concise stories 
 
     Jan. 2025 – present
 
-    1 year 2 months
+    
+
+    1 year 8 months
 
   ],
 )
 
 #regular-entry(
   [
-    #strong[Marion Chronicle-Tribune], Interim Managing Editor
+    #strong[Indiana Plain Dealer], Peru Managing Editor
 
-    #summary[Managed a newspaper during an extended transition between editors]
+    #summary[Produced a weekly newspaper as its sole employee, managing all aspects of publication]
 
-    - Produced stories as the newspaper's only reporter, publishing daily issues and forming connections to freelancers and student journalists to supplement coverage
+    - Published the Marion Chronicle-Tribune, a daily newspaper, for two months during a leadership transition, producing stories as its only reporter and hiring newsroom staff
 
-    - Hired and trained new reporting staff and helped incoming editor transition into the role
+    - Wrote eight to 10 news stories per week with photos, managing news coverage and reporting on courts, breaking news, local government, features, education, and business
 
-  ],
-  [
-    Marion, Ind.
-
-    Sept. 2024 – Dec. 2024
-
-    4 months
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Indiana Plain Dealer], Local Managing Editor
-
-    #summary[Ran a weekly newspaper as its sole reporter, fostering connections with the community]
-
-    - Wrote 8-10 stories weekly spanning crime, local government, courts, and features
-
-    - Generated story ideas, wrote articles, and took photographs to produce high-quality local coverage online and in print
-
-    - Implemented a social media strategy and enhanced search engine optimization (SEO) to grow digital audience engagement by 120\%
+    - Grew social media reach by 120\% by posting stories on Facebook, enhanced search engine optimization (SEO), and improved website layout and user experience
 
   ],
   [
     Peru, Ind.
 
     July 2023 – Dec. 2024
+
+    
 
     1 year 6 months
 
@@ -191,17 +179,17 @@ Versatile reporter who distills complex information into clear, concise stories 
 
 #regular-entry(
   [
-    #strong[Ball State Daily News], Art Director
+    #strong[Ball State Daily News], Visual Editor
 
-    - Coached a team of student designers creating data graphics, illustrations, and layouts for an award-winning weekly news magazine with a circulation of 7,000
-
-    - Coordinated between student photographers, journalists, and designers throughout the reporting process to create impactful visuals on deadline
+    - Mentored a team of eight student designers to create data graphics, illustrations, and layouts for an award-winning weekly news magazine with a circulation of 7,000
 
   ],
   [
     Muncie, Ind.
 
     Aug. 2022 – May 2023
+
+    
 
     10 months
 
@@ -210,27 +198,27 @@ Versatile reporter who distills complex information into clear, concise stories 
 
 #regular-entry(
   [
-    #strong[CCIM Outreach], Social Media Coordinator
+    #strong[Ball Bearings Magazine], Art Director
 
-    - Planned and executed social media and email campaigns, collaborating with college leadership to drive registration for a 1,000-student journalism workshop
-
-    - Created written marketing content with an emphasis on storytelling
+    - Designed four issues of a student-run magazine which earned state and national honors, including several first-place design awards from the Indiana Collegiate Press Association
 
   ],
   [
     Muncie, Ind.
 
-    Aug. 2022 – May 2023
+    Jan. 2022 – May 2023
 
-    10 months
+    
+
+    1 year 5 months
 
   ],
 )
 
 == Skills
 
-#strong[Areas of interest:] Higher education, county government, justice reform, foster care, economic development, data centers
+#strong[Coverage areas:] City and county government, higher education, justice reform, policing, breaking news, foster care, economic and business development, data centers, politics, and elections
 
-#strong[Skills:] Journalistic writing, data visualization, photojournalism, copy editing, news graphics, public records
+#strong[Skills:] Data visualization, photography, copy editing, news graphics, public records, layout design, social media management, graphic design, web design, video editing
 
-#strong[Technologies:] HTML, CSS, Python, PHP, Wordpress, Adobe Photoshop, Illustrator, Lightroom, and InDesign; Flourish, Datawrapper, DocumentCloud
+#strong[Technologies:] HTML, CSS, Python, WordPress, Adobe Photoshop, Illustrator, Lightroom, InDesign, and Premiere Pro; Flourish, Datawrapper, Microsoft Excel, and Google Pinpoint.
