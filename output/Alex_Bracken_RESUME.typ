@@ -99,7 +99,7 @@
 
 == Summary
 
-General assignment reporter with experience covering government, courts, and education at a daily newspaper, and independently running a weekly newspaper as its sole reporter. Past experience in photojournalism, data visualization, and graphic design helps add multimedia elements to reported stories that bring clarity to complex topics. Skilled in sorting through large volumes of public records to surface impactful and hard-to-get stories that hold public officials accountable.
+General assignment reporter with experience covering government, courts, and education at a daily newspaper, and independently running a weekly newspaper as its sole reporter. Past experience in photojournalism, data visualization, and graphic design helps add multimedia elements to reported stories that bring clarity to complex topics. Skilled in sorting through public records to surface impactful and hard-to-get stories that hold public officials accountable.
 
 == Education
 
